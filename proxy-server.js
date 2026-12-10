@@ -2,7 +2,7 @@ const http = require('http');
 const https = require('https');
 
 const PORT = 3000;
-const TARGET_API = 'https://api.excelkidshub.in/api';
+const TARGET_API = 'http://localhost:9090/api';
 
 const server = http.createServer((req, res) => {
   // Add CORS headers
